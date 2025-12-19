@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Streamlit
+.streamlit/
+
+# Editor
+.vscode/
+
+# Outputs
+predictions.xlsx
+
+# Presentations
+*.pptx
+
+# Raw datasets (license restricted)
+data/Telco-Customer-Churn.csv
