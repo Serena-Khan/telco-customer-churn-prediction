@@ -127,16 +127,18 @@ We trained **Random Forest** and **Logistic Regression** models. Random Forest p
 
 ## Screenshots
 
-**Dashboard Input Example:**  
 
+---
+
+## Screenshots
+
+**Dashboard Input Example:**
 ![Dashboard Input](./plots/dashboard_input.png)
 
-**Dashboard Prediction Output:**  
-
+**Dashboard Prediction Output:**
 ![Dashboard Output](./plots/dashboard_output.png)
 
-**Batch Prediction Example:**  
-
+**Batch Prediction Example:**
 ![Batch Prediction Excel](./plots/batch_prediction_excel.png)
 
 ---
@@ -148,4 +150,3 @@ This project demonstrates an end-to-end workflow for customer churn prediction, 
 ---
 
 **Author:** Serena Khan  
-**Date:** October 2025
